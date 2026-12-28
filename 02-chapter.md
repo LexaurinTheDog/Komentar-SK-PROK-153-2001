@@ -47,6 +47,11 @@ Upozornenie prokurátora
 
 Upozornenie je druhým základným prostriedkom prokurátorského dozoru popri proteste, mierenom však nie proti normatívnemu aktu, ale proti individuálnym správnym aktom vydávaným podľa § 21 ods. 1 písm. a) alebo proti nečinnosti orgánu verejnej správy. Zatiaľ čo protest smeruje k odstráneniu vadného všeobecne záväzného predpisu, upozornenie reaguje na konkrétne porušenie zákonnosti v individuálnej správnej činnosti alebo na jej absenciu. Zákon kladie na formálnu stránku upozornenia obdobne prísne nároky ako na protest — povinné náležitosti v odseku 2 (presné označenie porušených ustanovení, skutkové odôvodnenie, právny rozbor príčin a dosahu porušovania, návrh nápravných opatrení) zabezpečujú, že upozornenie nie je len všeobecnou výzvou, ale odborne fundovaným podkladom, ktorý orgánu verejnej správy umožňuje reálne posúdiť dôvodnosť námietky a prijať konkrétne nápravné opatrenia. Výslovné označenie podania ako „upozornenie prokurátora“ (písmeno c) má procesný význam pre jeho odlíšenie od iných podaní prokuratúry a pre spustenie lehôt podľa nasledujúceho § 29.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/21/2023](https://www.nssud.sk/rozhodovacia-cinnost/) — 22. 8. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Svk-21-2023.md)
+  > „Podmienka predchádzajúceho neúspešného podania sťažnosti alebo podnetu prokurátorovi je prejavom subsidiarity správneho súdnictva vo vzťahu k prostriedkom nápravy a ochrany poskytovaných v administratívnom konaní. Ingerencia správneho súdu by totiž mala nastupovať až v prípade, ak sa nezákonný stav, v danom prípade v podobe nečinnosti, nepodarilo odstrániť v rámci štruktúry orgánov verejnej správy. V sťažnosti alebo v podnete prokurátorovi musí pritom byť výslovne namietaná nečinnosť orgánu verejnej správy, ktorá by mala byť odstránená v prípade ich dôvodnosti na základe opatrení prijatých podľa § 19 ods. 1 písm. i) zákona č. 9/2010 Z. z. o sťažnostiach alebo upozornením prokurátora podľa § 28 zákona č. 153/2001 Z. z.“
+
 ### § 29
 
 > Konanie o upozornení prokurátora
@@ -239,6 +244,12 @@ VYBAVOVANIE PODNETOV
 > (5) Postupom podľa tohto zákona sa nemožno domáhať preskúmania zákonnosti rozhodnutia vydaného v trestnom konaní ani preskúmania zákonnosti postupu prokurátora v trestnom konaní, vrátane postupu spočívajúceho v preskúmaní postupu policajta²¹ᵃ) v priebehu vyšetrovania alebo skráteného vyšetrovania podľa Trestného poriadku. To neplatí, ak ide o podnet na podanie dovolania podľa Trestného poriadku.
 
 Piata časť zákona upravuje podnet ako univerzálny spúšťací mechanizmus výkonu pôsobnosti prokuratúry „zdola“ — na rozdiel od dozoru vykonávaného z vlastnej iniciatívy prokurátora tu ide o reakciu na podnet fyzickej alebo právnickej osoby. Legálna definícia podnetu v odseku 2 je zámerne široká (akékoľvek podanie smerujúce k tomu, aby prokurátor vykonal opatrenia v rozsahu svojej pôsobnosti), no odsek 3 ju významne zužuje negatívnym vymedzením siedmich kategórií podaní, ktoré sa za podnet nepovažujú — anonymné, nečitateľné, majúce charakter dopytu či žiadosti, podania len na informáciu, podania patriace do inej pôsobnosti, sťažnosti podľa osobitného predpisu a trestné oznámenia. Tento filter má zásadný praktický význam: chráni kapacitu prokuratúry pred zahltením podaniami, ktoré nemajú povahu skutočného podnetu na výkon dozoru, a súčasne jasne oddeľuje režim podnetu podľa tohto zákona od paralelných procesných režimov (sťažnostné konanie, trestné oznámenie podľa Trestného poriadku). Zásada materiálneho posudzovania obsahu podania bez ohľadu na jeho označenie (odsek 4) je prejavom zákazu prehnaného formalizmu a chráni podávateľa pred odmietnutím podnetu len pre nesprávne pomenovanie. Odsek 5 napokon vylučuje využitie inštitútu podnetu ako obchádzky riadneho prieskumu zákonnosti trestného konania — právoplatné rozhodnutia a postup v trestnom konaní (vrátane dozoru nad postupom policajta vo vyšetrovaní) sa preskúmavajú výlučne prostriedkami Trestného poriadku, nie mimoprocesným podnetom, s jedinou výnimkou podnetu na podanie dovolania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/111/2022](https://obcan.justice.sk/content/public/item/d8a25858-2f3d-4a03-804d-6e14a3b378a8) — 29. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-111-2022.md)
+  > „Podmienkou konania o žalobe proti nečinnosti orgánu verejnej správy je, že táto fyzická alebo právnická osoba vyčerpala zákonom ustanovený prostriedok nápravy proti nečinnosti, a to sťažnosť podľa § 5 zákona č. 9/2010 Z. z. o sťažnostiach alebo podnet na prokuratúre podľa § 31 zákona č. 153/2001 Z. z. o prokuratúre. Zákon ponecháva na voľbe účastníka konania, ktorý z uvedených prostriedkov nápravy využije.“
+  *Poznámka:* Najvyšší správny súd si tu výslovne osvojil odôvodnenie krajského súdu.
 
 ### § 32
 
@@ -631,6 +642,17 @@ Na rozdiel od bezprostredne nadriadeného prokurátora podľa § 53, ktorý je j
 Ustanovenie chráni integritu a dôvernosť spisu vedeného prokurátorom prísnym obmedzením okruhu osôb oprávnených doň nazerať — primárne ide výlučne o nadriadeného prokurátora v širšom zmysle podľa § 54 ods. 1 (teda ktoréhokoľvek z hierarchicky nadriadených prokurátorov), a mimo tohto okruhu len o iného prokurátora, ktorý si vyžiadal a získal súhlas nadriadeného (odsek 1). Táto reštriktívna úprava chráni tak záujmy trestného či iného konania (ktorých predčasné vyzradenie by mohlo ohroziť jeho výsledok), ako aj súkromie a iné chránené záujmy osôb dotknutých vecou. Osobitná výnimka pre funkcionárov Európskej prokuratúry (odsek 2) je podmienená kumulatívne funkčnou nevyhnutnosťou (potrebou na plnenie úloh Európskej prokuratúry) a predchádzajúcim súhlasom generálneho prokurátora ako najvyššieho predstaviteľa vnútroštátnej sústavy — čím sa aj v tejto medzištátne prepojenej oblasti zachováva kontrolný mechanizmus nad prístupom k vnútroštátnym spisom. Povinnosť vyhotoviť písomný záznam o každom nazretí do spisu (odsek 2 in fine) vytvára overiteľnú stopu, ktorá umožňuje spätne zistiť, kto a kedy mal do konkrétneho spisu prístup.
 
 Centrálny informačný systém prokuratúry
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Sžik/3/2020](https://obcan.justice.sk/content/public/item/42380d21-9fa8-40f2-ac70-bb1f737c1f1f) — 14. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Sžik-3-2020.md)
+  > „V prípade dozorového spisu totiž nemožno aplikovať komplexnú osobitnú úpravu obsiahnutú v § 69 Trestného poriadku, pretože na nazeranie do dozorového spisu sa vzťahuje § 55 zákona č. 153/2001 Z.z., ktorý upravuje, že nazerať do spisu, ktorý vedie prokurátor, môže iba jeho nadriadený prokurátor, alebo so súhlasom nadriadeného prokurátora iný prokurátor. Kasačný súd však v tejto súvislosti uvádza, že túto úpravu nemožno považovať za komplexnú, ako tomu bolo v prípade § 69 Trestného poriadku, pretože uvedené by s prihliadnutím na čl. 26 ods. 1 Ústavy SR bolo z pohľadu kasačného súdu v rozpore s ústavokonformným výkladom a prístup k informáciám by bol aplikovaný neželaným, reštriktívnym spôsobom.“
+  >
+  > „Kasačný súd konštatuje, že žiadosť o informáciu, pokiaľ je jej predmetom dozorový spis prokurátora je teda potrebné vybaviť v režime ustanovení zákona č. 211/2000 Z.z.“
+- *NSS SR* [2Svk/12/2023](https://obcan.justice.sk/content/public/item/d595478f-7912-47b8-a8f7-c8960e603f48) — 21. 2. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Svk-12-2023.md)
+  > „Platná právna úprava však popri zákone o slobode informácií upravuje v jednotlivých oblastiach výkonu verejnej moci, resp. ako súčasť procesných práv účastníka správneho konania, možnosť požiadať o určité druhy informácií aj na základe iných právnych predpisov (napr. § 23 správneho poriadku, § 55 zákona č. 153/2001 Z. z. o prokuratúre v účinnom znení, § 133 stavebného zákona v účinnom znení). Konkrétne predpisy stanovujú spôsoby prístupu, rozsah poskytovaných informácií, okruh osôb oprávnených sa s nimi oboznamovať aj ďalšie podmienky prístupu k nim.“
+  >
+  > „V takýchto prípadoch je vecou žiadateľa, aby si zvolil právny režim prístupu k informáciám, ktorý pre seba považuje za najvhodnejší, spravidla v závislosti od svojho postavenia a vzťahu k orgánu, od ktorého informácie požaduje.“
 
 ### § 55a
 
