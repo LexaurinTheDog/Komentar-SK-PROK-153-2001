@@ -279,6 +279,11 @@ Ustanovenie upravuje formálne náležitosti podnetu vrátane prípustných spô
 
 Ustanovenie dopĺňa negatívne vymedzenie podnetu z § 31 ods. 3 o procesné dôsledky nedostatkov podania, na ktoré sa v konaní o podnete neprihliada. Popri opakovaní dôvodov, prečo podanie nie je podnetom, alebo prečo v určenej lehote nebolo doplnené, pribúda v písmene d) osobitný dôvod — tretí a každý ďalší podnet v tej istej veci sa štandardne odmieta, čo je logickým dôsledkom pravidiel o (ďalšom) opakovanom podnete rozvedených v nasledujúcom § 36, avšak s výnimkou, keď nadriadený prokurátor rozhodne o jeho vybavení inak (typicky pri výskyte skutočne nových skutočností). Zásadný je odsek 2: pri neprihliadnutí na podanie nevzniká prokurátorovi povinnosť o tom podávateľa formálne upovedomiť, čo je odchýlka od štandardného modelu procesnej korešpondencie a odzrkadľuje, že ide o podania, ktoré vôbec nezaložili konanie o podnete v zmysle tohto zákona. Odsek 3 napokon upravuje postúpenie podania orgánu vecne príslušnému na jeho vybavenie s pätnásťdňovou lehotou na upovedomenie podávateľa — tu už informačná povinnosť platí, keďže ide o procesne odlišnú situáciu (podanie je vecne opodstatnené, len smeruje na nesprávny orgán).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [13SžNSS/2/2022](https://obcan.justice.sk/content/public/item/6caaa765-2a4a-4edc-89a7-5c0002d4365b) — 30. 11. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-13SžNSS-2-2022.md)
+  > „Z obsahu podania je zrejmé, že sa ním napáda procesný úkon žalovanej, ktorým bol žalobca upovedomený o postúpení jeho podania určeného GP SR na vybavenie inému orgánu v zmysle § 33 ods. 3 zákona č. 153/2001 Z. z., ide teda o procesný úkon prokurátora v rámci výkonu jeho funkcie podľa zákona č. 153/2001 Z. z. Prokurátor pri výkone svojej funkcie realizuje samostatné verejnomocenské oprávnenie, ktoré mu dáva zákon č. 153/2001 Z. z. Toto verejnomocenské oprávnenie vykonáva v rámci zákonom vymedzenej pôsobnosti, zákonom ustanovenými prostriedkami a zákonom určeným spôsobom (§ 3 a nasl. zákona č. 153/2001 Z. z.).“
+
 ### § 34
 
 > (1) Podnet možno podať na ktorejkoľvek prokuratúre. Vedúci služobného úradu je povinný zabezpečiť prijímanie podnetov v úradných hodinách určených na prijímanie podnetov.
@@ -308,6 +313,13 @@ Základná dvojmesačná lehota na vybavenie podnetu (odsek 1) je centrálnou pr
 > (3) Ak v tej istej veci, v ktorej už bol vybavený podnet iného podávateľa podnetu, podá podnet ďalší podávateľ podnetu bez uvedenia nových skutočností, vec netreba prešetrovať; podávateľ podnetu sa upovedomí o spôsobe vybavenia pôvodného podnetu.
 
 Opakovaný podnet plní funkciu vnútroprokurátorského opravného prostriedku voči spôsobu vybavenia pôvodného podnetu — namiesto súdneho prieskumu (ktorý zákon pri vybavovaní podnetu nepripúšťa, keďže nejde o rozhodnutie v zmysle správneho súdnictva) tak podávateľ získava možnosť dosiahnuť preskúmanie vecou nadriadeným prokurátorom alebo ním určeným prokurátorom, teda subjektom odlišným (hierarchicky vyšším) od toho, kto pôvodný podnet vybavoval. Odsek 2 zavádza dôležitú brzdu proti reťazeniu podnetov v tej istej veci — tretí a každý ďalší (tzv. ďalší opakovaný) podnet sa vybavuje len podmienečne, ak prináša nové skutočnosti alebo ak o jeho vybavení výslovne rozhodne nadriadený prokurátor, čo chráni kapacitu prokuratúry pred zneužívaním inštitútu opakovaného podnetu na donekonečna sa opakujúce napádanie tej istej veci bez nových argumentov. Analogické pravidlo pre podnety rôznych podávateľov v tej istej veci (odsek 3) sleduje ten istý účel efektivity — ak druhý podávateľ neprináša nič nové oproti už vybavenému podnetu prvého podávateľa, vec sa opätovne neprešetruje, len sa mu oznámi výsledok už uskutočneného vybavenia.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [13SžNSS/2/2022](https://obcan.justice.sk/content/public/item/6caaa765-2a4a-4edc-89a7-5c0002d4365b) — 30. 11. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-13SžNSS-2-2022.md)
+  > „Spôsob vybavenia podnetu (podania) prokurátorom je možné preskúmať na základe opakovaného podnetu v rámci subordinácie nadriadeným (alebo ním určeným) prokurátorom postupom podľa § 36 ods. 1 zákona č. 153/2001 Z. z.“
+  >
+  > „Vzhľadom na uvedené skutočnosti dospel Najvyšší správny súd k záveru, že v predmetnej veci sa žalobca domáha preskúmania procesného úkonu prokurátora (upovedomenia o postúpení podania) podľa § 153/2001 Z. z. prostredníctvom súdu, ktorého právomoc však nie je v tejto veci daná.“
 
 ### § 36a
 
@@ -451,6 +463,12 @@ Ustanovenie potvrdzuje monokratický princíp riadenia generálnej prokuratúry 
 
 Krajská prokuratúra tvorí strednú vrstvu trojstupňovej sústavy a jej postavenie je vo vzťahu k okresným prokuratúram vo svojom obvode paralelné postaveniu generálnej prokuratúry voči celej sústave — je ich nadriadeným orgánom (odsek 1) s obdobným katalógom riadiacich a dozorných úloh (riadenie, organizácia, kontrola a dozor nad jednotnosťou uplatňovania zákonov podľa písmen b) a c). Popri týchto vnútrosústavných úlohách krajská prokuratúra plní aj vlastnú operatívnu funkciu prijímania a zabezpečovania vybavenia trestných oznámení (písmeno d), čo ju odlišuje od generálnej prokuratúry, ktorá takúto priamu vstupnú agendu vo vzťahu k trestným oznámeniam v tomto katalógu nemá. Zapojenie do plnenia úloh z medzinárodných zmlúv a práva Európskej únie (písmeno e) reflektuje decentralizovaný výkon medzinárodnej justičnej spolupráce. Konštrukcia riadenia krajskej prokuratúry krajským prokurátorom (odsek 3) je zrkadlovým obrazom § 41, s výslovným zakotvením vzťahu zodpovednosti voči generálnemu prokurátorovi — táto veta explicitne zachytáva vertikálnu líniu nadriadenosti a podriadenosti, ktorá je nosným organizačným princípom celej sústavy prokuratúry.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžo/17/2012](https://www.nsud.sk/data/att/00d/666051.91ce86.pdf) — 26. 6. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžo-17-2012.md)
+  > „Zákon č. 312/2001 Z. z. umožňoval v ustanovení § 31 ods. 2, aby vedúci úradu, ktorý je štatutárnym orgánom, odvolal predstaveného aj bez uvedenia dôvodu, ak osobitný predpis neustanovuje inak. Krajský prokurátor v Trnave predstavuje vedúceho úradu, ktorým je Krajská prokuratúra Trnava (§ 10 ods. 3 veta druhá zákona č. 312/2001 Z. z.), pričom postavenie krajského prokurátora ako štatutárneho orgánu krajskej prokuratúry možno vyvodiť z ustanovenia § 42 ods. 3 zákona č. 153/2001 Z. z. o prokuratúre.“
+  *Poznámka:* Rozhodnutie sa týka zrušeného zákona č. 312/2001 Z. z. o štátnej službe; pre § 42 ods. 3 je podstatný záver o postavení krajského prokurátora ako štatutárneho orgánu krajskej prokuratúry.
+
 ### § 43
 
 > Okresná prokuratúra
@@ -470,6 +488,11 @@ Krajská prokuratúra tvorí strednú vrstvu trojstupňovej sústavy a jej posta
 Okresná prokuratúra ako základný, prvostupňový článok sústavy má oproti krajskej a generálnej prokuratúre logicky užší katalóg úloh — chýba jej riadiaca a dozorná pôsobnosť voči podriadeným prokuratúram (keďže je najnižším stupňom sústavy), a jej agenda sa sústreďuje na priamy operatívny výkon pôsobnosti okresného prokurátora vrátane prijímania a vybavovania trestných oznámení (písmeno b), ktoré je pre okresnú prokuratúru ako prvostupňový orgán trestného stíhania kľúčovou každodennou činnosťou. Formulácia zodpovednostného vzťahu v odseku 2 — okresný prokurátor zodpovedá krajskému prokurátorovi a prostredníctvom neho generálnemu prokurátorovi — explicitne zachytáva plnú vertikálu trojstupňovej zodpovednosti v sústave prokuratúry, ktorá spolu s § 41 a § 42 vytvára ucelený, hierarchicky usporiadaný reťazec riadiacej zodpovednosti od najnižšieho po najvyšší stupeň, čo je typickým prejavom monokratického a centralizovaného modelu organizácie prokuratúry, odlišného od modelu sudcovskej nezávislosti platného v súdnictve.
 
 Osobitné ustanovenia o organizácii prokuratúry v čase vojny alebo vojnového stavu
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžk/22/2017](https://obcan.justice.sk/content/public/item/8ee5887a-a1af-452a-bce2-db31c2758243) — 31. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžk-22-2017.md)
+  > „Vo vzťahu k námietke žalobkyne, že orgánmi činnými v trestnom konaní sú v zmysle § 10 ods. 1 Trestného poriadku len prokurátor a policajt, kasačný súd uvádza, že všetky tri vyššie spomínané rozhodnutia vydali okresní prokurátori Okresnej prokuratúry v Nitre, o čom svedčí jednak text záhlavia týchto rozhodnutí … ako aj podpis okresných prokurátorov na uvedených rozhodnutiach. Nič na tom nemení ani skutočnosť, že rozhodnutia boli vydané pod hlavičkou Okresnej prokuratúry Nitra. Ak by tieto rozhodnutia boli vydané Okresnou prokuratúrou Nitra, tak by museli byť vydané prokurátorom, ktorý stojí na čele Okresnej prokuratúry Nitra (§ 43 ods. 2 zákona č. 153/2001 Z. z.), a ktorý riadi činnosť Okresnej prokuratúry Nitra, a ním by aj museli byť podpísané.“
 
 ### § 44
 
@@ -630,6 +653,11 @@ Ustanovenie prináša legálnu definíciu pojmu „bezprostredne nadriadený pro
 > (4) Tam, kde sa v osobitnom zákone upravujúcom trestné konanie⁷) používa pojem nadriadený orgán prokurátora, rozumie sa tým nadriadený prokurátor uvedený v odsekoch 1 až 3.
 
 Na rozdiel od bezprostredne nadriadeného prokurátora podľa § 53, ktorý je jednostupňovým pojmom, „nadriadený prokurátor“ v zmysle § 6 (dovolávanom najmä pri opravných a inštrukčných oprávneniach v rámci vnútornej hierarchie) zahŕňa celý reťazec nadriadenosti od najbližšieho vyššieho článku až po generálneho prokurátora na vrchole sústavy — odsek 1 preto pri okresnom a najmä pri prokurátorovi okresnej prokuratúry vymenúva viacero súčasne nadriadených úrovní (prokurátor generálnej prokuratúry, príslušný krajský prokurátor aj prokurátor príslušnej krajskej prokuratúry). Zákon však pre osobitné účely — konanie podľa tohto zákona alebo osobitného zákona a vybavovanie podnetu — v odseku 2 zavádza užšie, praktickejšie chápanie nadriadeného prokurátora obmedzené len na dva stupne (generálny prokurátor, resp. príslušný krajský prokurátor), čo zodpovedá potrebe jednoznačne a rýchlo určiť konkrétny orgán príslušný napríklad na rozhodovanie o opakovanom podnete podľa § 36 alebo o predĺžení lehoty podľa § 35. Rovnako ako pri bezprostrednej nadriadenosti, aj tu je vzťah k Európskej prokuratúre vyňatý z vnútroštátnej hierarchie a podriadený jej vlastnému inštitucionálnemu rámcu (odsek 3), s rovnakým zjednocujúcim výkladovým pravidlom pre pojem nadriadený orgán prokurátora v trestnoprocesných predpisoch (odsek 4).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/7/2023](https://obcan.justice.sk/content/public/item/27081271-169d-418f-8551-af1d36ca04fc) — 6. 9. 2024, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-7-2023.md)
+  > „Podľa § 26 ods. 1 písm. a) zákona č. 154/2001 Z. z. je prokurátor povinný plniť (okrem iného) úlohy a pokyny uložené nadriadeným prokurátorom, ak bol s nimi riadne oboznámený. Nadriadeným prokurátorom na tento účel je podľa § 54 ods. 1 písm. e) zákona č. 153/2001 Z. z. o prokuratúre vždy generálny prokurátor, ktorý vydal príkaz č. 11/2019, a príslušný krajský prokurátor, teda vo vzťahu k disciplinárne obvinenej krajský prokurátor v Nitre, ktorý vydal opatrenie č. 2, opatrenie č. 18 a opatrenie č. 14, a preto ich disciplinárne obvinená bola povinná plniť podľa cit. § 26 ods. 1 písm. a) zákona č. 154/2001 Z. z.“
 
 ### § 55
 
