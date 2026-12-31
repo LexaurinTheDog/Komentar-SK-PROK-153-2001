@@ -556,6 +556,10 @@ Ustanovenie predstavuje jednu z výnimiek z pravidla väzby príslušnosti proku
 
 Táto osobitná úprava príslušnosti sa vzťahuje na dozor nad zákonnosťou v miestach obmedzenia osobnej slobody (väzenia, ústavy na výkon trestu, zariadenia policajného zaistenia a podobné miesta podľa § 18) — teda v oblasti, ktorá si vzhľadom na intenzitu zásahu do osobnej slobody vyžaduje osobitne kvalifikovanú a systematickú pozornosť. Zveruje pôvodnú príslušnosť priamo krajskému prokurátorovi s možnosťou delegovania na ním podriadených (spravidla okresných) prokurátorov v ním určenom rozsahu (odsek 1), čo umožňuje krajskému prokurátorovi centrálne koordinovať výkon tohto dozoru vo svojom obvode a súčasne prakticky ho deliť medzi viacerých prokurátorov podľa potreby. Miestna príslušnosť sa neviaže na obvod súdu, ale na sídlo orgánu spravujúceho konkrétne miesto obmedzenia osobnej slobody (odsek 2), čo je logické, keďže dozor sa vykonáva priamo v tomto zariadení, nie v súvislosti s konkrétnym súdnym konaním.
 
+**Určenie adresáta postúpenia.** V prípade postupu príslušníkov ústavu v Ilave krajský súd citoval pravidlo miestnej príslušnosti viazané na sídlo orgánu spravujúceho miesto výkonu trestu. Rozhodol, že po právoplatnosti postúpi vec Krajskej prokuratúre v Trenčíne.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 6. 9. 2016, [11S/123/2016](https://obcan.justice.sk/content/public/item/c3f3fae7-f4e7-404c-b023-32ee61967d6e), ECLI:SK:KSTN:2016:3016200393.1.*
+
 ### § 48
 
 > (1) Na vykonávanie dozoru nad zachovávaním zákonnosti orgánmi, ktorých pôsobnosť presahuje obvod krajskej prokuratúry, je príslušný generálny prokurátor a v rozsahu ním určenom ostatní prokurátori.

@@ -515,6 +515,10 @@ Ustanovenie upravuje jednu z historicky najvýznamnejších a osobitne citlivýc
 
 **TRETÍ DIEL — PÔSOBNOSŤ PROKURÁTORA V CIVILNOM PROCESE**
 
+**Nástroje dozoru pri výkone trestu.** Pri vysvetlení, prečo vec postupuje prokuratúre, krajský súd poukázal na previerky zákonnosti aj na písomný príkaz na zrušenie alebo pozastavenie vykonávania nezákonného rozhodnutia, príkazu či opatrenia. Sám také opatrenie nevydal.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 6. 9. 2016, [11S/123/2016](https://obcan.justice.sk/content/public/item/c3f3fae7-f4e7-404c-b023-32ee61967d6e), ECLI:SK:KSTN:2016:3016200393.1.*
+
 ### § 19
 
 > (1) Prokurátor vykonáva svoju pôsobnosť v civilnom procese v rozsahu ustanovenom osobitnými predpismi.9a)
